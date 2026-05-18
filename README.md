@@ -67,6 +67,14 @@ cd ortools-python
 python -m pytest tests\test_ortools_models.py
 ```
 
+Java OR-Tools:
+
+```powershell
+cd ortools-java
+.\run-ortools-java.ps1
+.\run-ortools-java-tests.ps1
+```
+
 Run all:
 
 ```powershell
@@ -86,9 +94,11 @@ Run all:
 
 - [`output/transport_plan_java.csv`](./output/transport_plan_java.csv)
 - [`output/transport_plan_python.csv`](./output/transport_plan_python.csv)
+- [`output/transport_plan_ortools_java.csv`](./output/transport_plan_ortools_java.csv)
 - [`output/transport_plan_ortools_python.csv`](./output/transport_plan_ortools_python.csv)
 - [`output/transshipment_plan_java.csv`](./output/transshipment_plan_java.csv)
 - [`output/transshipment_plan_python.csv`](./output/transshipment_plan_python.csv)
+- [`output/transshipment_plan_ortools_java.csv`](./output/transshipment_plan_ortools_java.csv)
 - [`output/transshipment_plan_ortools_python.csv`](./output/transshipment_plan_ortools_python.csv)
 
 ## Next steps
