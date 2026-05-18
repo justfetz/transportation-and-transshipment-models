@@ -1,0 +1,11 @@
+from_node,to_node,cost
+P1,H1,3
+P1,H2,5
+P2,H1,4
+P2,H2,2
+H1,M1,4
+H1,M2,6
+H1,M3,5
+H2,M1,7
+H2,M2,3
+H2,M3,4

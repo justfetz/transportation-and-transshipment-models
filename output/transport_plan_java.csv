@@ -1,0 +1,7 @@
+from_node,via_node,to_node,quantity,unit_cost
+S3,,D4,25,5
+S1,,D2,35,6
+S2,,D1,30,9
+S3,,D2,10,9
+S2,,D3,20,13
+S3,,D3,5,16
